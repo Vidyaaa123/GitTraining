@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="3" parallel="tests" name="EdgeTest(failed)">
+    <parameter name="browser" value="edge"/>
+    <parameter name="Url" value="https://www.capgemini.com/"/>
+    <classes>
+      <class name="Oct17.App">
+        <methods>
+          <include name="loginTc" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="launch"/>
+        </methods>
+      </class> <!-- Oct17.App -->
+    </classes>
+  </test> <!-- EdgeTest(failed) -->
+  <test thread-count="3" parallel="tests" name="ChromeTest(failed)">
+    <parameter name="browser" value="chrome"/>
+    <parameter name="Url" value="https://www.capgemini.com/"/>
+    <classes>
+      <class name="Oct17.App">
+        <methods>
+          <include name="loginTc" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="launch"/>
+        </methods>
+      </class> <!-- Oct17.App -->
+    </classes>
+  </test> <!-- ChromeTest(failed) -->
+  <test thread-count="3" parallel="tests" name="FirefoxTest(failed)">
+    <parameter name="browser" value="firefox"/>
+    <parameter name="Url" value="https://www.capgemini.com/"/>
+    <classes>
+      <class name="Oct17.App">
+        <methods>
+          <include name="loginTc" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="launch"/>
+        </methods>
+      </class> <!-- Oct17.App -->
+    </classes>
+  </test> <!-- FirefoxTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
